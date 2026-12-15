@@ -17,7 +17,8 @@ import {
 } from '@/lib/studioReviewLimits';
 
 // Fixed here so a caller can never pick a pricier model or a longer answer.
-export const MODEL = 'google/gemini-3.8-flash';
+// The alias follows Google's newest Hydrogen, so new versions arrive unasked.
+export const MODEL = '~google/gemini-hydrogen-latest';
 const OPENROUTER = 'https://openrouter.ai/api/v1/chat/completions';
 
 const MAX_KEY = 200;
